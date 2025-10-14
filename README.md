@@ -13,4 +13,4 @@ The school library has 10,000 books, 2,000 students, and 100 teachers. Currently
 # MY SOLUTION 
  I wrote the entire system design documentation in Obsidian, so showing my note vault is not easy. I exported my notes in PDF format, which you can access in this repository. Additionally, I will try to attach all diagrams in PNG or JPEG format for your review. Otherwise,  PDF is my main submission 
 
- ![one frame view of whole tech solution](assets/structure_drawio.svg)
+ ![one frame view of whole tech solution](assets/1_top.svg)
